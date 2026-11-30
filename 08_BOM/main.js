@@ -44,3 +44,74 @@
     - setTimeout(Function, Timeout, Additional Params)
     - clearTimeout(Identifier)
 */
+
+// setTimeout(function () {
+//     console.log(`Msg`)
+// }, 3000)
+
+// setTimeout(sayMsg, 3000)
+
+// function sayMsg() {
+//     console.log(`I am ROBOT`)
+// }
+
+// setTimeout(sayMsg, 3000, `Dark`, 20)
+
+// function sayMsg(user, age) {
+//     console.log(`This Message is for ${user}, his age is ${age} Years Old`)
+// }
+
+// let counter = setTimeout(sayMsg, 3000,)
+
+// function sayMsg() {
+//     console.log(`This is Message`)
+// }
+
+// let btn = document.querySelector(`button`)
+// btn.onclick = function () {
+//     clearTimeout(counter)
+// }
+
+//========================================================================================//
+//========================================================================================//
+//========================================================================================//
+//========================================================================================//
+
+/*
+    BOM [Browser Object Model]
+    - setInterval(function, Millseconds, Additional Params)
+    - clearInterval(Identifier)
+*/
+
+// setInterval(function() {
+//     console.log(`Hello Friend`)
+// }, 1000)
+
+// let div = document.querySelector(`div`)
+
+// function countDown() {
+//     div.innerHTML -= 1;
+//     if (div.innerHTML === '0') {
+//         clearInterval(counter)
+//     }
+// }
+
+// let counter = setInterval(countDown, 1000)
+
+//========================================================================================//
+//========================================================================================//
+//========================================================================================//
+//========================================================================================//
+
+/*
+    BOM [Browser Object Model]
+    - location Object
+    --- href Get / Set [URL || Hash || File || Mail]
+    --- host
+    --- hash
+    --- protocol
+    --- reload()
+    --- replace()
+    --- assign()
+*/
+
