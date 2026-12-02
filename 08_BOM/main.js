@@ -115,3 +115,44 @@
     --- assign()
 */
 
+// console.log(location)
+
+// console.log(location.href)
+
+// location.href = `/#sec01`
+
+
+// console.log(location.host)
+// console.log(location.hostname)
+
+// console.log(location.protocol)
+
+// console.log(localStorage.hash)
+
+// location.reload()    //Reloads the Page
+
+// location.replace(`https://google.com`)
+
+// location.assign(`https://google.com`)
+
+
+//========================================================================================//
+//========================================================================================//
+//========================================================================================//
+//========================================================================================//
+
+/*
+    BOM [Browser Object Model]
+    - open(URL [opt], Window Name Or Target Attr [Opt], Win Features [opt], History Repeat)
+    - close()
+    - Window Features
+    --- width [Num]
+    --- height [Num]
+    --- left [Num]
+    --- right [Num]
+
+
+    Search: 
+    - Window.Open Window Features
+*/
+
